@@ -1,0 +1,14 @@
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\bin\Debug\net9.0\AbstractClassesAndMethods.exe
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\bin\Debug\net9.0\AbstractClassesAndMethods.deps.json
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\bin\Debug\net9.0\AbstractClassesAndMethods.runtimeconfig.json
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\bin\Debug\net9.0\AbstractClassesAndMethods.dll
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\bin\Debug\net9.0\AbstractClassesAndMethods.pdb
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.AssemblyInfoInputs.cache
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.AssemblyInfo.cs
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.csproj.CoreCompileInputs.cache
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.dll
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\refint\AbstractClassesAndMethods.dll
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.pdb
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\AbstractClassesAndMethods.genruntimeconfig.cache
+C:\dcit318-assignment2-11254112\AbstractClassesAndMethods\obj\Debug\net9.0\ref\AbstractClassesAndMethods.dll
